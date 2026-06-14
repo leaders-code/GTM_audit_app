@@ -1,0 +1,45 @@
+@import '@fontsource-variable/geist';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  font-family: 'Geist Variable', Inter, system-ui, sans-serif;
+}
+
+body {
+  background-color: #FFFBF6;
+  color: #1E1E1E;
+}
+
+/* Dotted paper texture overlay */
+.dotted-bg {
+  background-image: radial-gradient(circle, #d4c4a8 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f5efe6;
+}
+::-webkit-scrollbar-thumb {
+  background: #E9DCC4;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #d4c4a8;
+}
+
+/* Score selector buttons */
+.score-btn {
+  @apply w-8 h-8 rounded text-xs font-semibold border transition-all duration-150 flex items-center justify-center;
+}
+.score-btn-active {
+  @apply text-white border-transparent shadow-sm;
+}
+.score-btn-inactive {
+  @apply bg-white text-gray-400 border-gray-200 hover:border-gray-400;
+}
